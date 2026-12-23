@@ -1,0 +1,3 @@
+
+# Third-party front-end files, not counted in language stats
+**/wwwroot/** linguist-vendored
